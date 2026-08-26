@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://okfarm.s6n.workers.dev/okfarm.schema.json",
+  "title": "okfarm configuration",
+  "description": "Which workflow runs a pull request has to have started, for .github/okfarm.yml",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "check": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "default": "okfarm"
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "default": {}
+    },
+    "workflows": {
+      "type": "object",
+      "properties": {
+        "include": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "**"
+          ]
+        },
+        "exclude": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "default": {}
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "pull_request",
+          "pull_request_target",
+          "push"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "default": [
+        "pull_request"
+      ]
+    },
+    "unexpectedRuns": {
+      "enum": [
+        "require",
+        "ignore"
+      ],
+      "type": "string",
+      "default": "require"
+    },
+    "missingRuns": {
+      "enum": [
+        "block",
+        "ignore"
+      ],
+      "type": "string",
+      "default": "block"
+    },
+    "pass": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "success",
+          "skipped",
+          "neutral",
+          "cancelled",
+          "action_required",
+          "stale"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "default": [
+        "success",
+        "skipped",
+        "neutral"
+      ]
+    }
+  },
+  "required": [
+    "version"
+  ],
+  "additionalProperties": false
+}
