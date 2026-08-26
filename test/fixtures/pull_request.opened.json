@@ -1,0 +1,22 @@
+{
+  "action": "opened",
+  "number": 7,
+  "pull_request": {
+    "id": 2103458821,
+    "number": 7,
+    "state": "open",
+    "draft": false,
+    "title": "Add the login form",
+    "base": { "ref": "main", "sha": "8fd1e0b2c3a4d5e6f708192a3b4c5d6e7f809102" },
+    "head": { "ref": "feature/login", "sha": "c0ffee0000000000000000000000000000000000" }
+  },
+  "repository": {
+    "id": 903112748,
+    "name": "okfarm",
+    "full_name": "siketyan/okfarm",
+    "owner": { "login": "siketyan", "id": 7702430, "type": "User" },
+    "default_branch": "main"
+  },
+  "sender": { "login": "siketyan", "id": 7702430, "type": "User" },
+  "installation": { "id": 62841903, "node_id": "MDIzOkludGVncmF0aW9uSW5zdGFsbGF0aW9uNjI4NDE5MDM=" }
+}

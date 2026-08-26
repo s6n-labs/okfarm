@@ -1,0 +1,26 @@
+{
+  "action": "completed",
+  "workflow_run": {
+    "id": 19384756102,
+    "name": "CI",
+    "path": ".github/workflows/ci.yml",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "run_number": 42,
+    "run_attempt": 1,
+    "head_sha": "c0ffee0000000000000000000000000000000000",
+    "html_url": "https://github.com/siketyan/okfarm/actions/runs/19384756102",
+    "pull_requests": [{ "number": 7 }]
+  },
+  "workflow": { "id": 148372910, "name": "CI", "path": ".github/workflows/ci.yml" },
+  "repository": {
+    "id": 903112748,
+    "name": "okfarm",
+    "full_name": "siketyan/okfarm",
+    "owner": { "login": "siketyan", "id": 7702430, "type": "User" },
+    "default_branch": "main"
+  },
+  "sender": { "login": "siketyan", "id": 7702430, "type": "User" },
+  "installation": { "id": 62841903, "node_id": "MDIzOkludGVncmF0aW9uSW5zdGFsbGF0aW9uNjI4NDE5MDM=" }
+}
